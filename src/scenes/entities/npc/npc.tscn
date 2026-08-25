@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bcacotimefdwb"]
+
+[ext_resource type="Script" uid="uid://cadgpbtcm02jo" path="res://src/scenes/entities/npc/npc.gd" id="1_o14mi"]
+
+[node name="npc" type="CharacterBody2D" unique_id=162737453]
+script = ExtResource("1_o14mi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1091335460]
