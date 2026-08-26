@@ -7,6 +7,10 @@ func _physics_process(_delta: float) -> void:
 	
 	if direction.length() != 0:
 		direction = direction.normalized()
-		velocity = direction * speed
+		
+		var potential_speed = direction * speed
+		velocity = lerp(velocity, potential_speed, 0.22)
+	else:
+		velocity = lerp(velocity, Vector2.ZERO, 0.28)
 
 	move_and_slide()

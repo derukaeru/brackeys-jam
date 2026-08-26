@@ -2,8 +2,12 @@
 
 [ext_resource type="Script" uid="uid://b2nfbownoqsli" path="res://src/scenes/main/main.gd" id="1_hsw67"]
 [ext_resource type="PackedScene" uid="uid://7d0bg8vv5m7" path="res://src/scenes/entities/player/player.tscn" id="2_4rfip"]
+[ext_resource type="PackedScene" uid="uid://bkwymuoqmooh6" path="res://src/scenes/map/map.tscn" id="2_45uaa"]
 
 [node name="main" type="Node2D" unique_id=184185896]
 script = ExtResource("1_hsw67")
 
+[node name="map" parent="." unique_id=595745523 instance=ExtResource("2_45uaa")]
+
 [node name="player" parent="." unique_id=593426007 instance=ExtResource("2_4rfip")]
+position = Vector2(304, 227)

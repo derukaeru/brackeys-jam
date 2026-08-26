@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://7d0bg8vv5m7"]
 
 [ext_resource type="Script" uid="uid://yvre1fb6rms1" path="res://src/scenes/entities/player/player.gd" id="1_cwxsj"]
+[ext_resource type="Texture2D" uid="uid://btuc128scihtk" path="res://src/assets/sprites/entities/player.png" id="2_n2rgn"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yel1f"]
 
@@ -10,3 +11,7 @@ script = ExtResource("1_cwxsj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=665583280]
 shape = SubResource("CircleShape2D_yel1f")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1874890795]
+position = Vector2(0, -15)
+texture = ExtResource("2_n2rgn")
