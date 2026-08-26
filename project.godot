@@ -24,6 +24,13 @@ Registry="*uid://r15t03osburk"
 SceneChanger="*uid://c6tds73e11g3m"
 Util="*uid://br5k0b28bdmq5"
 
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=480
+window/stretch/mode="viewport"
+window/stretch/aspect="keep_height"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")

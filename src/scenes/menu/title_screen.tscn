@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dix67ojrdr6ht"]
 
+[ext_resource type="Script" uid="uid://cdswl8bxpnc8i" path="res://src/scenes/menu/title_screen.gd" id="1_fbi7p"]
+
 [node name="title_screen" type="Control" unique_id=198211424]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +9,38 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_fbi7p")
+
+[node name="background" type="TextureRect" parent="." unique_id=2061466300]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="main_menu" type="Control" parent="." unique_id=1883291657]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="start" type="Button" parent="main_menu" unique_id=1440639262]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -96.0
+offset_top = -48.0
+offset_right = 96.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "start"
